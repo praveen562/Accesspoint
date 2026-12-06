@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AccessPilot Test Website</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            background: white;
+        }
+
+        .low-contrast {
+            color: #cccccc;
+            background: #ffffff;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to Our Website</h1>
+
+    <!-- Accessibility Issue 1: Missing alt text -->
+    <img src="https://placehold.co/200x100" width="200">
+
+    <!-- Accessibility Issue 2: Button without accessible name -->
+    <button>
+        <svg width="20" height="20">
+            <circle cx="10" cy="10" r="8" fill="blue"/>
+        </svg>
+    </button>
+
+    <!-- Accessibility Issue 3: Input without label -->
+    <form>
+        <input type="text" placeholder="Enter your name">
+        <button type="submit">Submit</button>
+    </form>
+
+    <!-- Accessibility Issue 4: Poor color contrast -->
+    <p class="low-contrast">
+        This text has very low contrast.
+    </p>
+
+    <!-- Accessibility Issue 5: Incorrect heading hierarchy -->
+    <h4>Our Services</h4>
+
+    <p>Welcome to our accessibility testing page.</p>
+
+</body>
+</html>
